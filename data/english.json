@@ -1,0 +1,722 @@
+[
+  {
+    "question": "Choose the correct answer: A synonym for “happy” is?",
+    "choices": [
+      "joyful",
+      "angry",
+      "empty",
+      "rough"
+    ],
+    "answer": "joyful",
+    "explanation": "The correct answer is “joyful”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: An antonym for “ancient” is?",
+    "choices": [
+      "modern",
+      "old",
+      "historic",
+      "ruined"
+    ],
+    "answer": "modern",
+    "explanation": "The correct answer is “modern”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The plural of “child” is?",
+    "choices": [
+      "children",
+      "childs",
+      "childes",
+      "child"
+    ],
+    "answer": "children",
+    "explanation": "The correct answer is “children”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The past tense of “go” is?",
+    "choices": [
+      "went",
+      "goed",
+      "gone",
+      "going"
+    ],
+    "answer": "went",
+    "explanation": "The correct answer is “went”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A noun in “Birds fly quickly” is?",
+    "choices": [
+      "Birds",
+      "fly",
+      "quickly",
+      "very"
+    ],
+    "answer": "Birds",
+    "explanation": "The correct answer is “Birds”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: An adverb in “She spoke softly” is?",
+    "choices": [
+      "softly",
+      "She",
+      "spoke",
+      "speech"
+    ],
+    "answer": "softly",
+    "explanation": "The correct answer is “softly”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A pronoun that replaces “Ali and Sara” is?",
+    "choices": [
+      "they",
+      "he",
+      "she",
+      "it"
+    ],
+    "answer": "they",
+    "explanation": "The correct answer is “they”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The comparative form of “good” is?",
+    "choices": [
+      "better",
+      "gooder",
+      "best",
+      "more good"
+    ],
+    "answer": "better",
+    "explanation": "The correct answer is “better”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A conjunction among these is?",
+    "choices": [
+      "because",
+      "rapidly",
+      "green",
+      "pencil"
+    ],
+    "answer": "because",
+    "explanation": "The correct answer is “because”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A correctly spelled word is?",
+    "choices": [
+      "necessary",
+      "neccessary",
+      "necesary",
+      "necessery"
+    ],
+    "answer": "necessary",
+    "explanation": "The correct answer is “necessary”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A complete sentence is?",
+    "choices": [
+      "The rain stopped.",
+      "Because of rain.",
+      "Running outside.",
+      "After the storm."
+    ],
+    "answer": "The rain stopped.",
+    "explanation": "The correct answer is “The rain stopped.”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A metaphor is?",
+    "choices": [
+      "Time is a thief.",
+      "Time is like a river.",
+      "The clock ticks.",
+      "Noon arrived."
+    ],
+    "answer": "Time is a thief.",
+    "explanation": "The correct answer is “Time is a thief.”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The prefix “un-” generally means?",
+    "choices": [
+      "not",
+      "again",
+      "before",
+      "under"
+    ],
+    "answer": "not",
+    "explanation": "The correct answer is “not”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A word closest to “meticulous” is?",
+    "choices": [
+      "careful",
+      "reckless",
+      "speedy",
+      "ordinary"
+    ],
+    "answer": "careful",
+    "explanation": "The correct answer is “careful”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A word closest to “ephemeral” is?",
+    "choices": [
+      "short-lived",
+      "eternal",
+      "powerful",
+      "heavy"
+    ],
+    "answer": "short-lived",
+    "explanation": "The correct answer is “short-lived”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A word closest to “mitigate” is?",
+    "choices": [
+      "lessen",
+      "intensify",
+      "announce",
+      "copy"
+    ],
+    "answer": "lessen",
+    "explanation": "The correct answer is “lessen”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A word closest to “ubiquitous” is?",
+    "choices": [
+      "widespread",
+      "fragile",
+      "rare",
+      "secret"
+    ],
+    "answer": "widespread",
+    "explanation": "The correct answer is “widespread”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A word closest to “candid” is?",
+    "choices": [
+      "frank",
+      "deceptive",
+      "timid",
+      "formal"
+    ],
+    "answer": "frank",
+    "explanation": "The correct answer is “frank”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A word closest to “obsolete” is?",
+    "choices": [
+      "outdated",
+      "innovative",
+      "popular",
+      "new"
+    ],
+    "answer": "outdated",
+    "explanation": "The correct answer is “outdated”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A word closest to “resilient” is?",
+    "choices": [
+      "quick to recover",
+      "easily broken",
+      "unchanging",
+      "unaware"
+    ],
+    "answer": "quick to recover",
+    "explanation": "The correct answer is “quick to recover”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Apply your knowledge: The comparative form of “good” is?",
+    "choices": [
+      "better",
+      "gooder",
+      "best",
+      "more good"
+    ],
+    "answer": "better",
+    "explanation": "The correct answer is “better”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A conjunction among these is?",
+    "choices": [
+      "because",
+      "rapidly",
+      "green",
+      "pencil"
+    ],
+    "answer": "because",
+    "explanation": "The correct answer is “because”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A correctly spelled word is?",
+    "choices": [
+      "necessary",
+      "neccessary",
+      "necesary",
+      "necessery"
+    ],
+    "answer": "necessary",
+    "explanation": "The correct answer is “necessary”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A complete sentence is?",
+    "choices": [
+      "The rain stopped.",
+      "Because of rain.",
+      "Running outside.",
+      "After the storm."
+    ],
+    "answer": "The rain stopped.",
+    "explanation": "The correct answer is “The rain stopped.”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A metaphor is?",
+    "choices": [
+      "Time is a thief.",
+      "Time is like a river.",
+      "The clock ticks.",
+      "Noon arrived."
+    ],
+    "answer": "Time is a thief.",
+    "explanation": "The correct answer is “Time is a thief.”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The prefix “un-” generally means?",
+    "choices": [
+      "not",
+      "again",
+      "before",
+      "under"
+    ],
+    "answer": "not",
+    "explanation": "The correct answer is “not”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A word closest to “meticulous” is?",
+    "choices": [
+      "careful",
+      "reckless",
+      "speedy",
+      "ordinary"
+    ],
+    "answer": "careful",
+    "explanation": "The correct answer is “careful”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A word closest to “ephemeral” is?",
+    "choices": [
+      "short-lived",
+      "eternal",
+      "powerful",
+      "heavy"
+    ],
+    "answer": "short-lived",
+    "explanation": "The correct answer is “short-lived”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A word closest to “mitigate” is?",
+    "choices": [
+      "lessen",
+      "intensify",
+      "announce",
+      "copy"
+    ],
+    "answer": "lessen",
+    "explanation": "The correct answer is “lessen”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A word closest to “ubiquitous” is?",
+    "choices": [
+      "widespread",
+      "fragile",
+      "rare",
+      "secret"
+    ],
+    "answer": "widespread",
+    "explanation": "The correct answer is “widespread”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A word closest to “candid” is?",
+    "choices": [
+      "frank",
+      "deceptive",
+      "timid",
+      "formal"
+    ],
+    "answer": "frank",
+    "explanation": "The correct answer is “frank”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A word closest to “obsolete” is?",
+    "choices": [
+      "outdated",
+      "innovative",
+      "popular",
+      "new"
+    ],
+    "answer": "outdated",
+    "explanation": "The correct answer is “outdated”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A word closest to “resilient” is?",
+    "choices": [
+      "quick to recover",
+      "easily broken",
+      "unchanging",
+      "unaware"
+    ],
+    "answer": "quick to recover",
+    "explanation": "The correct answer is “quick to recover”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A synonym for “happy” is?",
+    "choices": [
+      "joyful",
+      "angry",
+      "empty",
+      "rough"
+    ],
+    "answer": "joyful",
+    "explanation": "The correct answer is “joyful”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: An antonym for “ancient” is?",
+    "choices": [
+      "modern",
+      "old",
+      "historic",
+      "ruined"
+    ],
+    "answer": "modern",
+    "explanation": "The correct answer is “modern”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The plural of “child” is?",
+    "choices": [
+      "children",
+      "childs",
+      "childes",
+      "child"
+    ],
+    "answer": "children",
+    "explanation": "The correct answer is “children”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The past tense of “go” is?",
+    "choices": [
+      "went",
+      "goed",
+      "gone",
+      "going"
+    ],
+    "answer": "went",
+    "explanation": "The correct answer is “went”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A noun in “Birds fly quickly” is?",
+    "choices": [
+      "Birds",
+      "fly",
+      "quickly",
+      "very"
+    ],
+    "answer": "Birds",
+    "explanation": "The correct answer is “Birds”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: An adverb in “She spoke softly” is?",
+    "choices": [
+      "softly",
+      "She",
+      "spoke",
+      "speech"
+    ],
+    "answer": "softly",
+    "explanation": "The correct answer is “softly”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A pronoun that replaces “Ali and Sara” is?",
+    "choices": [
+      "they",
+      "he",
+      "she",
+      "it"
+    ],
+    "answer": "they",
+    "explanation": "The correct answer is “they”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Advanced check: A word closest to “ephemeral” is?",
+    "choices": [
+      "short-lived",
+      "eternal",
+      "powerful",
+      "heavy"
+    ],
+    "answer": "short-lived",
+    "explanation": "The correct answer is “short-lived”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A word closest to “mitigate” is?",
+    "choices": [
+      "lessen",
+      "intensify",
+      "announce",
+      "copy"
+    ],
+    "answer": "lessen",
+    "explanation": "The correct answer is “lessen”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A word closest to “ubiquitous” is?",
+    "choices": [
+      "widespread",
+      "fragile",
+      "rare",
+      "secret"
+    ],
+    "answer": "widespread",
+    "explanation": "The correct answer is “widespread”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A word closest to “candid” is?",
+    "choices": [
+      "frank",
+      "deceptive",
+      "timid",
+      "formal"
+    ],
+    "answer": "frank",
+    "explanation": "The correct answer is “frank”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A word closest to “obsolete” is?",
+    "choices": [
+      "outdated",
+      "innovative",
+      "popular",
+      "new"
+    ],
+    "answer": "outdated",
+    "explanation": "The correct answer is “outdated”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A word closest to “resilient” is?",
+    "choices": [
+      "quick to recover",
+      "easily broken",
+      "unchanging",
+      "unaware"
+    ],
+    "answer": "quick to recover",
+    "explanation": "The correct answer is “quick to recover”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A synonym for “happy” is?",
+    "choices": [
+      "joyful",
+      "angry",
+      "empty",
+      "rough"
+    ],
+    "answer": "joyful",
+    "explanation": "The correct answer is “joyful”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: An antonym for “ancient” is?",
+    "choices": [
+      "modern",
+      "old",
+      "historic",
+      "ruined"
+    ],
+    "answer": "modern",
+    "explanation": "The correct answer is “modern”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The plural of “child” is?",
+    "choices": [
+      "children",
+      "childs",
+      "childes",
+      "child"
+    ],
+    "answer": "children",
+    "explanation": "The correct answer is “children”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The past tense of “go” is?",
+    "choices": [
+      "went",
+      "goed",
+      "gone",
+      "going"
+    ],
+    "answer": "went",
+    "explanation": "The correct answer is “went”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A noun in “Birds fly quickly” is?",
+    "choices": [
+      "Birds",
+      "fly",
+      "quickly",
+      "very"
+    ],
+    "answer": "Birds",
+    "explanation": "The correct answer is “Birds”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: An adverb in “She spoke softly” is?",
+    "choices": [
+      "softly",
+      "She",
+      "spoke",
+      "speech"
+    ],
+    "answer": "softly",
+    "explanation": "The correct answer is “softly”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A pronoun that replaces “Ali and Sara” is?",
+    "choices": [
+      "they",
+      "he",
+      "she",
+      "it"
+    ],
+    "answer": "they",
+    "explanation": "The correct answer is “they”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The comparative form of “good” is?",
+    "choices": [
+      "better",
+      "gooder",
+      "best",
+      "more good"
+    ],
+    "answer": "better",
+    "explanation": "The correct answer is “better”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A conjunction among these is?",
+    "choices": [
+      "because",
+      "rapidly",
+      "green",
+      "pencil"
+    ],
+    "answer": "because",
+    "explanation": "The correct answer is “because”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A correctly spelled word is?",
+    "choices": [
+      "necessary",
+      "neccessary",
+      "necesary",
+      "necessery"
+    ],
+    "answer": "necessary",
+    "explanation": "The correct answer is “necessary”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A complete sentence is?",
+    "choices": [
+      "The rain stopped.",
+      "Because of rain.",
+      "Running outside.",
+      "After the storm."
+    ],
+    "answer": "The rain stopped.",
+    "explanation": "The correct answer is “The rain stopped.”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A metaphor is?",
+    "choices": [
+      "Time is a thief.",
+      "Time is like a river.",
+      "The clock ticks.",
+      "Noon arrived."
+    ],
+    "answer": "Time is a thief.",
+    "explanation": "The correct answer is “Time is a thief.”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The prefix “un-” generally means?",
+    "choices": [
+      "not",
+      "again",
+      "before",
+      "under"
+    ],
+    "answer": "not",
+    "explanation": "The correct answer is “not”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A word closest to “meticulous” is?",
+    "choices": [
+      "careful",
+      "reckless",
+      "speedy",
+      "ordinary"
+    ],
+    "answer": "careful",
+    "explanation": "The correct answer is “careful”.",
+    "difficulty": "Hard"
+  }
+]

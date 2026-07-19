@@ -1,0 +1,722 @@
+[
+  {
+    "question": "Choose the correct answer: The Arabic word كتاب means?",
+    "choices": [
+      "book",
+      "house",
+      "pen",
+      "door"
+    ],
+    "answer": "book",
+    "explanation": "The correct answer is “book”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Arabic word مدرسة means?",
+    "choices": [
+      "school",
+      "hospital",
+      "market",
+      "garden"
+    ],
+    "answer": "school",
+    "explanation": "The correct answer is “school”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Arabic word ماء means?",
+    "choices": [
+      "water",
+      "food",
+      "fire",
+      "air"
+    ],
+    "answer": "water",
+    "explanation": "The correct answer is “water”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Arabic word شمس means?",
+    "choices": [
+      "sun",
+      "moon",
+      "star",
+      "cloud"
+    ],
+    "answer": "sun",
+    "explanation": "The correct answer is “sun”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Arabic word قمر means?",
+    "choices": [
+      "moon",
+      "sun",
+      "earth",
+      "sea"
+    ],
+    "answer": "moon",
+    "explanation": "The correct answer is “moon”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Arabic word بيت means?",
+    "choices": [
+      "house",
+      "street",
+      "car",
+      "tree"
+    ],
+    "answer": "house",
+    "explanation": "The correct answer is “house”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Arabic word قلم means?",
+    "choices": [
+      "pen",
+      "book",
+      "chair",
+      "window"
+    ],
+    "answer": "pen",
+    "explanation": "The correct answer is “pen”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Arabic word معلم means?",
+    "choices": [
+      "teacher",
+      "student",
+      "doctor",
+      "engineer"
+    ],
+    "answer": "teacher",
+    "explanation": "The correct answer is “teacher”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Arabic word طالب means?",
+    "choices": [
+      "student",
+      "teacher",
+      "farmer",
+      "driver"
+    ],
+    "answer": "student",
+    "explanation": "The correct answer is “student”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Arabic word صباح means?",
+    "choices": [
+      "morning",
+      "evening",
+      "night",
+      "week"
+    ],
+    "answer": "morning",
+    "explanation": "The correct answer is “morning”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The opposite of كبير is?",
+    "choices": [
+      "صغير",
+      "طويل",
+      "جميل",
+      "سريع"
+    ],
+    "answer": "صغير",
+    "explanation": "The correct answer is “صغير”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The opposite of سريع is?",
+    "choices": [
+      "بطيء",
+      "قريب",
+      "قوي",
+      "جديد"
+    ],
+    "answer": "بطيء",
+    "explanation": "The correct answer is “بطيء”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The plural of كتاب is?",
+    "choices": [
+      "كتب",
+      "كتابان",
+      "كاتب",
+      "مكتبة"
+    ],
+    "answer": "كتب",
+    "explanation": "The correct answer is “كتب”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The feminine form of معلم is?",
+    "choices": [
+      "معلمة",
+      "معلمون",
+      "تعليم",
+      "عالم"
+    ],
+    "answer": "معلمة",
+    "explanation": "The correct answer is “معلمة”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: أنا is a pronoun meaning?",
+    "choices": [
+      "I",
+      "you",
+      "he",
+      "they"
+    ],
+    "answer": "I",
+    "explanation": "The correct answer is “I”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: نحن is a pronoun meaning?",
+    "choices": [
+      "we",
+      "I",
+      "she",
+      "you singular"
+    ],
+    "answer": "we",
+    "explanation": "The correct answer is “we”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Arabic definite article is?",
+    "choices": [
+      "ال",
+      "من",
+      "في",
+      "إلى"
+    ],
+    "answer": "ال",
+    "explanation": "The correct answer is “ال”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The word في commonly means?",
+    "choices": [
+      "in",
+      "from",
+      "to",
+      "on"
+    ],
+    "answer": "in",
+    "explanation": "The correct answer is “in”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The phrase شكراً means?",
+    "choices": [
+      "thank you",
+      "goodbye",
+      "welcome",
+      "please enter"
+    ],
+    "answer": "thank you",
+    "explanation": "The correct answer is “thank you”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The phrase السلام عليكم is a?",
+    "choices": [
+      "greeting",
+      "question about time",
+      "number",
+      "place name"
+    ],
+    "answer": "greeting",
+    "explanation": "The correct answer is “greeting”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic word معلم means?",
+    "choices": [
+      "teacher",
+      "student",
+      "doctor",
+      "engineer"
+    ],
+    "answer": "teacher",
+    "explanation": "The correct answer is “teacher”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic word طالب means?",
+    "choices": [
+      "student",
+      "teacher",
+      "farmer",
+      "driver"
+    ],
+    "answer": "student",
+    "explanation": "The correct answer is “student”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic word صباح means?",
+    "choices": [
+      "morning",
+      "evening",
+      "night",
+      "week"
+    ],
+    "answer": "morning",
+    "explanation": "The correct answer is “morning”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The opposite of كبير is?",
+    "choices": [
+      "صغير",
+      "طويل",
+      "جميل",
+      "سريع"
+    ],
+    "answer": "صغير",
+    "explanation": "The correct answer is “صغير”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The opposite of سريع is?",
+    "choices": [
+      "بطيء",
+      "قريب",
+      "قوي",
+      "جديد"
+    ],
+    "answer": "بطيء",
+    "explanation": "The correct answer is “بطيء”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The plural of كتاب is?",
+    "choices": [
+      "كتب",
+      "كتابان",
+      "كاتب",
+      "مكتبة"
+    ],
+    "answer": "كتب",
+    "explanation": "The correct answer is “كتب”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The feminine form of معلم is?",
+    "choices": [
+      "معلمة",
+      "معلمون",
+      "تعليم",
+      "عالم"
+    ],
+    "answer": "معلمة",
+    "explanation": "The correct answer is “معلمة”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: أنا is a pronoun meaning?",
+    "choices": [
+      "I",
+      "you",
+      "he",
+      "they"
+    ],
+    "answer": "I",
+    "explanation": "The correct answer is “I”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: نحن is a pronoun meaning?",
+    "choices": [
+      "we",
+      "I",
+      "she",
+      "you singular"
+    ],
+    "answer": "we",
+    "explanation": "The correct answer is “we”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic definite article is?",
+    "choices": [
+      "ال",
+      "من",
+      "في",
+      "إلى"
+    ],
+    "answer": "ال",
+    "explanation": "The correct answer is “ال”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The word في commonly means?",
+    "choices": [
+      "in",
+      "from",
+      "to",
+      "on"
+    ],
+    "answer": "in",
+    "explanation": "The correct answer is “in”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The phrase شكراً means?",
+    "choices": [
+      "thank you",
+      "goodbye",
+      "welcome",
+      "please enter"
+    ],
+    "answer": "thank you",
+    "explanation": "The correct answer is “thank you”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The phrase السلام عليكم is a?",
+    "choices": [
+      "greeting",
+      "question about time",
+      "number",
+      "place name"
+    ],
+    "answer": "greeting",
+    "explanation": "The correct answer is “greeting”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic word كتاب means?",
+    "choices": [
+      "book",
+      "house",
+      "pen",
+      "door"
+    ],
+    "answer": "book",
+    "explanation": "The correct answer is “book”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic word مدرسة means?",
+    "choices": [
+      "school",
+      "hospital",
+      "market",
+      "garden"
+    ],
+    "answer": "school",
+    "explanation": "The correct answer is “school”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic word ماء means?",
+    "choices": [
+      "water",
+      "food",
+      "fire",
+      "air"
+    ],
+    "answer": "water",
+    "explanation": "The correct answer is “water”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic word شمس means?",
+    "choices": [
+      "sun",
+      "moon",
+      "star",
+      "cloud"
+    ],
+    "answer": "sun",
+    "explanation": "The correct answer is “sun”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic word قمر means?",
+    "choices": [
+      "moon",
+      "sun",
+      "earth",
+      "sea"
+    ],
+    "answer": "moon",
+    "explanation": "The correct answer is “moon”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic word بيت means?",
+    "choices": [
+      "house",
+      "street",
+      "car",
+      "tree"
+    ],
+    "answer": "house",
+    "explanation": "The correct answer is “house”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Arabic word قلم means?",
+    "choices": [
+      "pen",
+      "book",
+      "chair",
+      "window"
+    ],
+    "answer": "pen",
+    "explanation": "The correct answer is “pen”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Advanced check: أنا is a pronoun meaning?",
+    "choices": [
+      "I",
+      "you",
+      "he",
+      "they"
+    ],
+    "answer": "I",
+    "explanation": "The correct answer is “I”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: نحن is a pronoun meaning?",
+    "choices": [
+      "we",
+      "I",
+      "she",
+      "you singular"
+    ],
+    "answer": "we",
+    "explanation": "The correct answer is “we”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic definite article is?",
+    "choices": [
+      "ال",
+      "من",
+      "في",
+      "إلى"
+    ],
+    "answer": "ال",
+    "explanation": "The correct answer is “ال”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The word في commonly means?",
+    "choices": [
+      "in",
+      "from",
+      "to",
+      "on"
+    ],
+    "answer": "in",
+    "explanation": "The correct answer is “in”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The phrase شكراً means?",
+    "choices": [
+      "thank you",
+      "goodbye",
+      "welcome",
+      "please enter"
+    ],
+    "answer": "thank you",
+    "explanation": "The correct answer is “thank you”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The phrase السلام عليكم is a?",
+    "choices": [
+      "greeting",
+      "question about time",
+      "number",
+      "place name"
+    ],
+    "answer": "greeting",
+    "explanation": "The correct answer is “greeting”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic word كتاب means?",
+    "choices": [
+      "book",
+      "house",
+      "pen",
+      "door"
+    ],
+    "answer": "book",
+    "explanation": "The correct answer is “book”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic word مدرسة means?",
+    "choices": [
+      "school",
+      "hospital",
+      "market",
+      "garden"
+    ],
+    "answer": "school",
+    "explanation": "The correct answer is “school”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic word ماء means?",
+    "choices": [
+      "water",
+      "food",
+      "fire",
+      "air"
+    ],
+    "answer": "water",
+    "explanation": "The correct answer is “water”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic word شمس means?",
+    "choices": [
+      "sun",
+      "moon",
+      "star",
+      "cloud"
+    ],
+    "answer": "sun",
+    "explanation": "The correct answer is “sun”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic word قمر means?",
+    "choices": [
+      "moon",
+      "sun",
+      "earth",
+      "sea"
+    ],
+    "answer": "moon",
+    "explanation": "The correct answer is “moon”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic word بيت means?",
+    "choices": [
+      "house",
+      "street",
+      "car",
+      "tree"
+    ],
+    "answer": "house",
+    "explanation": "The correct answer is “house”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic word قلم means?",
+    "choices": [
+      "pen",
+      "book",
+      "chair",
+      "window"
+    ],
+    "answer": "pen",
+    "explanation": "The correct answer is “pen”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic word معلم means?",
+    "choices": [
+      "teacher",
+      "student",
+      "doctor",
+      "engineer"
+    ],
+    "answer": "teacher",
+    "explanation": "The correct answer is “teacher”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic word طالب means?",
+    "choices": [
+      "student",
+      "teacher",
+      "farmer",
+      "driver"
+    ],
+    "answer": "student",
+    "explanation": "The correct answer is “student”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Arabic word صباح means?",
+    "choices": [
+      "morning",
+      "evening",
+      "night",
+      "week"
+    ],
+    "answer": "morning",
+    "explanation": "The correct answer is “morning”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The opposite of كبير is?",
+    "choices": [
+      "صغير",
+      "طويل",
+      "جميل",
+      "سريع"
+    ],
+    "answer": "صغير",
+    "explanation": "The correct answer is “صغير”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The opposite of سريع is?",
+    "choices": [
+      "بطيء",
+      "قريب",
+      "قوي",
+      "جديد"
+    ],
+    "answer": "بطيء",
+    "explanation": "The correct answer is “بطيء”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The plural of كتاب is?",
+    "choices": [
+      "كتب",
+      "كتابان",
+      "كاتب",
+      "مكتبة"
+    ],
+    "answer": "كتب",
+    "explanation": "The correct answer is “كتب”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The feminine form of معلم is?",
+    "choices": [
+      "معلمة",
+      "معلمون",
+      "تعليم",
+      "عالم"
+    ],
+    "answer": "معلمة",
+    "explanation": "The correct answer is “معلمة”.",
+    "difficulty": "Hard"
+  }
+]

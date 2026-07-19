@@ -1,0 +1,722 @@
+[
+  {
+    "question": "Choose the correct answer: The basic unit of life is the?",
+    "choices": [
+      "cell",
+      "tissue",
+      "organ",
+      "atom"
+    ],
+    "answer": "cell",
+    "explanation": "The correct answer is “cell”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The organ that pumps blood is the?",
+    "choices": [
+      "heart",
+      "lung",
+      "kidney",
+      "stomach"
+    ],
+    "answer": "heart",
+    "explanation": "The correct answer is “heart”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Plants make glucose by?",
+    "choices": [
+      "photosynthesis",
+      "digestion",
+      "fermentation",
+      "filtration"
+    ],
+    "answer": "photosynthesis",
+    "explanation": "The correct answer is “photosynthesis”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The molecule carrying hereditary information is?",
+    "choices": [
+      "DNA",
+      "glucose",
+      "water",
+      "calcium"
+    ],
+    "answer": "DNA",
+    "explanation": "The correct answer is “DNA”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The green plant pigment is?",
+    "choices": [
+      "chlorophyll",
+      "hemoglobin",
+      "melanin",
+      "keratin"
+    ],
+    "answer": "chlorophyll",
+    "explanation": "The correct answer is “chlorophyll”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Cells use oxygen mainly in the?",
+    "choices": [
+      "mitochondria",
+      "ribosome",
+      "nucleus",
+      "Golgi body"
+    ],
+    "answer": "mitochondria",
+    "explanation": "The correct answer is “mitochondria”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Water crossing a selective membrane is?",
+    "choices": [
+      "osmosis",
+      "mitosis",
+      "translation",
+      "digestion"
+    ],
+    "answer": "osmosis",
+    "explanation": "The correct answer is “osmosis”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Vessels carrying blood away from the heart are?",
+    "choices": [
+      "arteries",
+      "veins",
+      "capillaries",
+      "lymph nodes"
+    ],
+    "answer": "arteries",
+    "explanation": "The correct answer is “arteries”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The enzyme that digests starch is?",
+    "choices": [
+      "amylase",
+      "lipase",
+      "pepsin",
+      "catalase"
+    ],
+    "answer": "amylase",
+    "explanation": "The correct answer is “amylase”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Mitosis normally produces?",
+    "choices": [
+      "two similar cells",
+      "four gametes",
+      "one zygote",
+      "eight spores"
+    ],
+    "answer": "two similar cells",
+    "explanation": "The correct answer is “two similar cells”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Plant tissue transporting sugars is?",
+    "choices": [
+      "phloem",
+      "xylem",
+      "epidermis",
+      "cortex"
+    ],
+    "answer": "phloem",
+    "explanation": "The correct answer is “phloem”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The hormone that lowers blood glucose is?",
+    "choices": [
+      "insulin",
+      "glucagon",
+      "adrenaline",
+      "thyroxine"
+    ],
+    "answer": "insulin",
+    "explanation": "The correct answer is “insulin”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Adenine pairs with this base in DNA?",
+    "choices": [
+      "thymine",
+      "uracil",
+      "guanine",
+      "cytosine"
+    ],
+    "answer": "thymine",
+    "explanation": "The correct answer is “thymine”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The enzyme that unwinds DNA is?",
+    "choices": [
+      "helicase",
+      "ligase",
+      "amylase",
+      "peptidase"
+    ],
+    "answer": "helicase",
+    "explanation": "The correct answer is “helicase”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Calvin cycle occurs in the?",
+    "choices": [
+      "chloroplast stroma",
+      "thylakoid lumen",
+      "cytosol",
+      "nucleus"
+    ],
+    "answer": "chloroplast stroma",
+    "explanation": "The correct answer is “chloroplast stroma”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Random allele-frequency change is?",
+    "choices": [
+      "genetic drift",
+      "gene flow",
+      "translation",
+      "homeostasis"
+    ],
+    "answer": "genetic drift",
+    "explanation": "The correct answer is “genetic drift”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The enzyme joining Okazaki fragments is?",
+    "choices": [
+      "DNA ligase",
+      "helicase",
+      "primase",
+      "RuBisCO"
+    ],
+    "answer": "DNA ligase",
+    "explanation": "The correct answer is “DNA ligase”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: CNS myelin is formed by?",
+    "choices": [
+      "oligodendrocytes",
+      "Schwann cells",
+      "platelets",
+      "erythrocytes"
+    ],
+    "answer": "oligodendrocytes",
+    "explanation": "The correct answer is “oligodendrocytes”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Genes controlling body-plan patterning are?",
+    "choices": [
+      "Hox genes",
+      "lac genes",
+      "rRNA genes",
+      "globin only"
+    ],
+    "answer": "Hox genes",
+    "explanation": "The correct answer is “Hox genes”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Density-dependent microbial signaling is?",
+    "choices": [
+      "quorum sensing",
+      "osmosis",
+      "phototropism",
+      "transpiration"
+    ],
+    "answer": "quorum sensing",
+    "explanation": "The correct answer is “quorum sensing”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Apply your knowledge: Vessels carrying blood away from the heart are?",
+    "choices": [
+      "arteries",
+      "veins",
+      "capillaries",
+      "lymph nodes"
+    ],
+    "answer": "arteries",
+    "explanation": "The correct answer is “arteries”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The enzyme that digests starch is?",
+    "choices": [
+      "amylase",
+      "lipase",
+      "pepsin",
+      "catalase"
+    ],
+    "answer": "amylase",
+    "explanation": "The correct answer is “amylase”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Mitosis normally produces?",
+    "choices": [
+      "two similar cells",
+      "four gametes",
+      "one zygote",
+      "eight spores"
+    ],
+    "answer": "two similar cells",
+    "explanation": "The correct answer is “two similar cells”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Plant tissue transporting sugars is?",
+    "choices": [
+      "phloem",
+      "xylem",
+      "epidermis",
+      "cortex"
+    ],
+    "answer": "phloem",
+    "explanation": "The correct answer is “phloem”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The hormone that lowers blood glucose is?",
+    "choices": [
+      "insulin",
+      "glucagon",
+      "adrenaline",
+      "thyroxine"
+    ],
+    "answer": "insulin",
+    "explanation": "The correct answer is “insulin”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Adenine pairs with this base in DNA?",
+    "choices": [
+      "thymine",
+      "uracil",
+      "guanine",
+      "cytosine"
+    ],
+    "answer": "thymine",
+    "explanation": "The correct answer is “thymine”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The enzyme that unwinds DNA is?",
+    "choices": [
+      "helicase",
+      "ligase",
+      "amylase",
+      "peptidase"
+    ],
+    "answer": "helicase",
+    "explanation": "The correct answer is “helicase”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Calvin cycle occurs in the?",
+    "choices": [
+      "chloroplast stroma",
+      "thylakoid lumen",
+      "cytosol",
+      "nucleus"
+    ],
+    "answer": "chloroplast stroma",
+    "explanation": "The correct answer is “chloroplast stroma”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Random allele-frequency change is?",
+    "choices": [
+      "genetic drift",
+      "gene flow",
+      "translation",
+      "homeostasis"
+    ],
+    "answer": "genetic drift",
+    "explanation": "The correct answer is “genetic drift”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The enzyme joining Okazaki fragments is?",
+    "choices": [
+      "DNA ligase",
+      "helicase",
+      "primase",
+      "RuBisCO"
+    ],
+    "answer": "DNA ligase",
+    "explanation": "The correct answer is “DNA ligase”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: CNS myelin is formed by?",
+    "choices": [
+      "oligodendrocytes",
+      "Schwann cells",
+      "platelets",
+      "erythrocytes"
+    ],
+    "answer": "oligodendrocytes",
+    "explanation": "The correct answer is “oligodendrocytes”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Genes controlling body-plan patterning are?",
+    "choices": [
+      "Hox genes",
+      "lac genes",
+      "rRNA genes",
+      "globin only"
+    ],
+    "answer": "Hox genes",
+    "explanation": "The correct answer is “Hox genes”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Density-dependent microbial signaling is?",
+    "choices": [
+      "quorum sensing",
+      "osmosis",
+      "phototropism",
+      "transpiration"
+    ],
+    "answer": "quorum sensing",
+    "explanation": "The correct answer is “quorum sensing”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The basic unit of life is the?",
+    "choices": [
+      "cell",
+      "tissue",
+      "organ",
+      "atom"
+    ],
+    "answer": "cell",
+    "explanation": "The correct answer is “cell”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The organ that pumps blood is the?",
+    "choices": [
+      "heart",
+      "lung",
+      "kidney",
+      "stomach"
+    ],
+    "answer": "heart",
+    "explanation": "The correct answer is “heart”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Plants make glucose by?",
+    "choices": [
+      "photosynthesis",
+      "digestion",
+      "fermentation",
+      "filtration"
+    ],
+    "answer": "photosynthesis",
+    "explanation": "The correct answer is “photosynthesis”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The molecule carrying hereditary information is?",
+    "choices": [
+      "DNA",
+      "glucose",
+      "water",
+      "calcium"
+    ],
+    "answer": "DNA",
+    "explanation": "The correct answer is “DNA”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The green plant pigment is?",
+    "choices": [
+      "chlorophyll",
+      "hemoglobin",
+      "melanin",
+      "keratin"
+    ],
+    "answer": "chlorophyll",
+    "explanation": "The correct answer is “chlorophyll”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Cells use oxygen mainly in the?",
+    "choices": [
+      "mitochondria",
+      "ribosome",
+      "nucleus",
+      "Golgi body"
+    ],
+    "answer": "mitochondria",
+    "explanation": "The correct answer is “mitochondria”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Water crossing a selective membrane is?",
+    "choices": [
+      "osmosis",
+      "mitosis",
+      "translation",
+      "digestion"
+    ],
+    "answer": "osmosis",
+    "explanation": "The correct answer is “osmosis”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Advanced check: The Calvin cycle occurs in the?",
+    "choices": [
+      "chloroplast stroma",
+      "thylakoid lumen",
+      "cytosol",
+      "nucleus"
+    ],
+    "answer": "chloroplast stroma",
+    "explanation": "The correct answer is “chloroplast stroma”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Random allele-frequency change is?",
+    "choices": [
+      "genetic drift",
+      "gene flow",
+      "translation",
+      "homeostasis"
+    ],
+    "answer": "genetic drift",
+    "explanation": "The correct answer is “genetic drift”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The enzyme joining Okazaki fragments is?",
+    "choices": [
+      "DNA ligase",
+      "helicase",
+      "primase",
+      "RuBisCO"
+    ],
+    "answer": "DNA ligase",
+    "explanation": "The correct answer is “DNA ligase”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: CNS myelin is formed by?",
+    "choices": [
+      "oligodendrocytes",
+      "Schwann cells",
+      "platelets",
+      "erythrocytes"
+    ],
+    "answer": "oligodendrocytes",
+    "explanation": "The correct answer is “oligodendrocytes”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Genes controlling body-plan patterning are?",
+    "choices": [
+      "Hox genes",
+      "lac genes",
+      "rRNA genes",
+      "globin only"
+    ],
+    "answer": "Hox genes",
+    "explanation": "The correct answer is “Hox genes”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Density-dependent microbial signaling is?",
+    "choices": [
+      "quorum sensing",
+      "osmosis",
+      "phototropism",
+      "transpiration"
+    ],
+    "answer": "quorum sensing",
+    "explanation": "The correct answer is “quorum sensing”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The basic unit of life is the?",
+    "choices": [
+      "cell",
+      "tissue",
+      "organ",
+      "atom"
+    ],
+    "answer": "cell",
+    "explanation": "The correct answer is “cell”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The organ that pumps blood is the?",
+    "choices": [
+      "heart",
+      "lung",
+      "kidney",
+      "stomach"
+    ],
+    "answer": "heart",
+    "explanation": "The correct answer is “heart”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Plants make glucose by?",
+    "choices": [
+      "photosynthesis",
+      "digestion",
+      "fermentation",
+      "filtration"
+    ],
+    "answer": "photosynthesis",
+    "explanation": "The correct answer is “photosynthesis”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The molecule carrying hereditary information is?",
+    "choices": [
+      "DNA",
+      "glucose",
+      "water",
+      "calcium"
+    ],
+    "answer": "DNA",
+    "explanation": "The correct answer is “DNA”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The green plant pigment is?",
+    "choices": [
+      "chlorophyll",
+      "hemoglobin",
+      "melanin",
+      "keratin"
+    ],
+    "answer": "chlorophyll",
+    "explanation": "The correct answer is “chlorophyll”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Cells use oxygen mainly in the?",
+    "choices": [
+      "mitochondria",
+      "ribosome",
+      "nucleus",
+      "Golgi body"
+    ],
+    "answer": "mitochondria",
+    "explanation": "The correct answer is “mitochondria”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Water crossing a selective membrane is?",
+    "choices": [
+      "osmosis",
+      "mitosis",
+      "translation",
+      "digestion"
+    ],
+    "answer": "osmosis",
+    "explanation": "The correct answer is “osmosis”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Vessels carrying blood away from the heart are?",
+    "choices": [
+      "arteries",
+      "veins",
+      "capillaries",
+      "lymph nodes"
+    ],
+    "answer": "arteries",
+    "explanation": "The correct answer is “arteries”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The enzyme that digests starch is?",
+    "choices": [
+      "amylase",
+      "lipase",
+      "pepsin",
+      "catalase"
+    ],
+    "answer": "amylase",
+    "explanation": "The correct answer is “amylase”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Mitosis normally produces?",
+    "choices": [
+      "two similar cells",
+      "four gametes",
+      "one zygote",
+      "eight spores"
+    ],
+    "answer": "two similar cells",
+    "explanation": "The correct answer is “two similar cells”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Plant tissue transporting sugars is?",
+    "choices": [
+      "phloem",
+      "xylem",
+      "epidermis",
+      "cortex"
+    ],
+    "answer": "phloem",
+    "explanation": "The correct answer is “phloem”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The hormone that lowers blood glucose is?",
+    "choices": [
+      "insulin",
+      "glucagon",
+      "adrenaline",
+      "thyroxine"
+    ],
+    "answer": "insulin",
+    "explanation": "The correct answer is “insulin”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Adenine pairs with this base in DNA?",
+    "choices": [
+      "thymine",
+      "uracil",
+      "guanine",
+      "cytosine"
+    ],
+    "answer": "thymine",
+    "explanation": "The correct answer is “thymine”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The enzyme that unwinds DNA is?",
+    "choices": [
+      "helicase",
+      "ligase",
+      "amylase",
+      "peptidase"
+    ],
+    "answer": "helicase",
+    "explanation": "The correct answer is “helicase”.",
+    "difficulty": "Hard"
+  }
+]

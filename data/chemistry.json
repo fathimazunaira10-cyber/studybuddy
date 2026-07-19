@@ -1,0 +1,722 @@
+[
+  {
+    "question": "Choose the correct answer: The smallest unit of an element is an?",
+    "choices": [
+      "atom",
+      "cell",
+      "compound",
+      "crystal"
+    ],
+    "answer": "atom",
+    "explanation": "The correct answer is “atom”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Water has the formula?",
+    "choices": [
+      "H₂O",
+      "CO₂",
+      "O₂",
+      "NaCl"
+    ],
+    "answer": "H₂O",
+    "explanation": "The correct answer is “H₂O”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A pH below 7 is?",
+    "choices": [
+      "acidic",
+      "basic",
+      "neutral",
+      "radioactive"
+    ],
+    "answer": "acidic",
+    "explanation": "The correct answer is “acidic”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The center of an atom is the?",
+    "choices": [
+      "nucleus",
+      "electron cloud",
+      "ion",
+      "bond"
+    ],
+    "answer": "nucleus",
+    "explanation": "The correct answer is “nucleus”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A negatively charged particle is an?",
+    "choices": [
+      "electron",
+      "proton",
+      "neutron",
+      "nucleus"
+    ],
+    "answer": "electron",
+    "explanation": "The correct answer is “electron”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The periodic table symbol for gold is?",
+    "choices": [
+      "Au",
+      "Ag",
+      "Gd",
+      "Go"
+    ],
+    "answer": "Au",
+    "explanation": "The correct answer is “Au”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A substance speeding a reaction without being consumed is a?",
+    "choices": [
+      "catalyst",
+      "reactant",
+      "solvent",
+      "salt"
+    ],
+    "answer": "catalyst",
+    "explanation": "The correct answer is “catalyst”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Ionic bonding involves?",
+    "choices": [
+      "electron transfer",
+      "shared protons",
+      "neutron loss",
+      "only weak forces"
+    ],
+    "answer": "electron transfer",
+    "explanation": "The correct answer is “electron transfer”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Avogadro's constant is approximately?",
+    "choices": [
+      "6.02 × 10²³",
+      "3.00 × 10⁸",
+      "9.81",
+      "1.60 × 10⁻¹⁹"
+    ],
+    "answer": "6.02 × 10²³",
+    "explanation": "The correct answer is “6.02 × 10²³”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Oxidation is commonly defined as?",
+    "choices": [
+      "loss of electrons",
+      "gain of electrons",
+      "gain of neutrons",
+      "loss of mass"
+    ],
+    "answer": "loss of electrons",
+    "explanation": "The correct answer is “loss of electrons”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A covalent bond involves?",
+    "choices": [
+      "shared electron pairs",
+      "transferred nuclei",
+      "free protons",
+      "only ions"
+    ],
+    "answer": "shared electron pairs",
+    "explanation": "The correct answer is “shared electron pairs”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The gas released by acid plus carbonate is?",
+    "choices": [
+      "carbon dioxide",
+      "oxygen",
+      "hydrogen",
+      "nitrogen"
+    ],
+    "answer": "carbon dioxide",
+    "explanation": "The correct answer is “carbon dioxide”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The molar mass of O₂ is?",
+    "choices": [
+      "32 g/mol",
+      "16 g/mol",
+      "18 g/mol",
+      "64 g/mol"
+    ],
+    "answer": "32 g/mol",
+    "explanation": "The correct answer is “32 g/mol”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The shape of methane is?",
+    "choices": [
+      "tetrahedral",
+      "linear",
+      "bent",
+      "square planar"
+    ],
+    "answer": "tetrahedral",
+    "explanation": "The correct answer is “tetrahedral”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: An equilibrium catalyst changes the?",
+    "choices": [
+      "rate of reaching equilibrium",
+      "equilibrium constant",
+      "final composition",
+      "reaction enthalpy"
+    ],
+    "answer": "rate of reaching equilibrium",
+    "explanation": "The correct answer is “rate of reaching equilibrium”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The conjugate base of H₂CO₃ is?",
+    "choices": [
+      "HCO₃⁻",
+      "CO₃²⁻",
+      "H₃O⁺",
+      "OH⁻"
+    ],
+    "answer": "HCO₃⁻",
+    "explanation": "The correct answer is “HCO₃⁻”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The hybridization of carbon in ethene is?",
+    "choices": [
+      "sp²",
+      "sp",
+      "sp³",
+      "dsp²"
+    ],
+    "answer": "sp²",
+    "explanation": "The correct answer is “sp²”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A buffer resists changes in?",
+    "choices": [
+      "pH",
+      "mass",
+      "temperature",
+      "volume"
+    ],
+    "answer": "pH",
+    "explanation": "The correct answer is “pH”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The rate law is determined primarily by?",
+    "choices": [
+      "experiment",
+      "balanced coefficients always",
+      "molar mass",
+      "color"
+    ],
+    "answer": "experiment",
+    "explanation": "The correct answer is “experiment”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Entropy is a measure related to?",
+    "choices": [
+      "energy dispersal",
+      "atomic charge",
+      "pH only",
+      "bond count only"
+    ],
+    "answer": "energy dispersal",
+    "explanation": "The correct answer is “energy dispersal”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Apply your knowledge: Ionic bonding involves?",
+    "choices": [
+      "electron transfer",
+      "shared protons",
+      "neutron loss",
+      "only weak forces"
+    ],
+    "answer": "electron transfer",
+    "explanation": "The correct answer is “electron transfer”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Avogadro's constant is approximately?",
+    "choices": [
+      "6.02 × 10²³",
+      "3.00 × 10⁸",
+      "9.81",
+      "1.60 × 10⁻¹⁹"
+    ],
+    "answer": "6.02 × 10²³",
+    "explanation": "The correct answer is “6.02 × 10²³”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Oxidation is commonly defined as?",
+    "choices": [
+      "loss of electrons",
+      "gain of electrons",
+      "gain of neutrons",
+      "loss of mass"
+    ],
+    "answer": "loss of electrons",
+    "explanation": "The correct answer is “loss of electrons”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A covalent bond involves?",
+    "choices": [
+      "shared electron pairs",
+      "transferred nuclei",
+      "free protons",
+      "only ions"
+    ],
+    "answer": "shared electron pairs",
+    "explanation": "The correct answer is “shared electron pairs”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The gas released by acid plus carbonate is?",
+    "choices": [
+      "carbon dioxide",
+      "oxygen",
+      "hydrogen",
+      "nitrogen"
+    ],
+    "answer": "carbon dioxide",
+    "explanation": "The correct answer is “carbon dioxide”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The molar mass of O₂ is?",
+    "choices": [
+      "32 g/mol",
+      "16 g/mol",
+      "18 g/mol",
+      "64 g/mol"
+    ],
+    "answer": "32 g/mol",
+    "explanation": "The correct answer is “32 g/mol”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The shape of methane is?",
+    "choices": [
+      "tetrahedral",
+      "linear",
+      "bent",
+      "square planar"
+    ],
+    "answer": "tetrahedral",
+    "explanation": "The correct answer is “tetrahedral”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: An equilibrium catalyst changes the?",
+    "choices": [
+      "rate of reaching equilibrium",
+      "equilibrium constant",
+      "final composition",
+      "reaction enthalpy"
+    ],
+    "answer": "rate of reaching equilibrium",
+    "explanation": "The correct answer is “rate of reaching equilibrium”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The conjugate base of H₂CO₃ is?",
+    "choices": [
+      "HCO₃⁻",
+      "CO₃²⁻",
+      "H₃O⁺",
+      "OH⁻"
+    ],
+    "answer": "HCO₃⁻",
+    "explanation": "The correct answer is “HCO₃⁻”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The hybridization of carbon in ethene is?",
+    "choices": [
+      "sp²",
+      "sp",
+      "sp³",
+      "dsp²"
+    ],
+    "answer": "sp²",
+    "explanation": "The correct answer is “sp²”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A buffer resists changes in?",
+    "choices": [
+      "pH",
+      "mass",
+      "temperature",
+      "volume"
+    ],
+    "answer": "pH",
+    "explanation": "The correct answer is “pH”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The rate law is determined primarily by?",
+    "choices": [
+      "experiment",
+      "balanced coefficients always",
+      "molar mass",
+      "color"
+    ],
+    "answer": "experiment",
+    "explanation": "The correct answer is “experiment”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Entropy is a measure related to?",
+    "choices": [
+      "energy dispersal",
+      "atomic charge",
+      "pH only",
+      "bond count only"
+    ],
+    "answer": "energy dispersal",
+    "explanation": "The correct answer is “energy dispersal”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The smallest unit of an element is an?",
+    "choices": [
+      "atom",
+      "cell",
+      "compound",
+      "crystal"
+    ],
+    "answer": "atom",
+    "explanation": "The correct answer is “atom”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Water has the formula?",
+    "choices": [
+      "H₂O",
+      "CO₂",
+      "O₂",
+      "NaCl"
+    ],
+    "answer": "H₂O",
+    "explanation": "The correct answer is “H₂O”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A pH below 7 is?",
+    "choices": [
+      "acidic",
+      "basic",
+      "neutral",
+      "radioactive"
+    ],
+    "answer": "acidic",
+    "explanation": "The correct answer is “acidic”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The center of an atom is the?",
+    "choices": [
+      "nucleus",
+      "electron cloud",
+      "ion",
+      "bond"
+    ],
+    "answer": "nucleus",
+    "explanation": "The correct answer is “nucleus”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A negatively charged particle is an?",
+    "choices": [
+      "electron",
+      "proton",
+      "neutron",
+      "nucleus"
+    ],
+    "answer": "electron",
+    "explanation": "The correct answer is “electron”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The periodic table symbol for gold is?",
+    "choices": [
+      "Au",
+      "Ag",
+      "Gd",
+      "Go"
+    ],
+    "answer": "Au",
+    "explanation": "The correct answer is “Au”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A substance speeding a reaction without being consumed is a?",
+    "choices": [
+      "catalyst",
+      "reactant",
+      "solvent",
+      "salt"
+    ],
+    "answer": "catalyst",
+    "explanation": "The correct answer is “catalyst”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Advanced check: An equilibrium catalyst changes the?",
+    "choices": [
+      "rate of reaching equilibrium",
+      "equilibrium constant",
+      "final composition",
+      "reaction enthalpy"
+    ],
+    "answer": "rate of reaching equilibrium",
+    "explanation": "The correct answer is “rate of reaching equilibrium”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The conjugate base of H₂CO₃ is?",
+    "choices": [
+      "HCO₃⁻",
+      "CO₃²⁻",
+      "H₃O⁺",
+      "OH⁻"
+    ],
+    "answer": "HCO₃⁻",
+    "explanation": "The correct answer is “HCO₃⁻”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The hybridization of carbon in ethene is?",
+    "choices": [
+      "sp²",
+      "sp",
+      "sp³",
+      "dsp²"
+    ],
+    "answer": "sp²",
+    "explanation": "The correct answer is “sp²”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A buffer resists changes in?",
+    "choices": [
+      "pH",
+      "mass",
+      "temperature",
+      "volume"
+    ],
+    "answer": "pH",
+    "explanation": "The correct answer is “pH”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The rate law is determined primarily by?",
+    "choices": [
+      "experiment",
+      "balanced coefficients always",
+      "molar mass",
+      "color"
+    ],
+    "answer": "experiment",
+    "explanation": "The correct answer is “experiment”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Entropy is a measure related to?",
+    "choices": [
+      "energy dispersal",
+      "atomic charge",
+      "pH only",
+      "bond count only"
+    ],
+    "answer": "energy dispersal",
+    "explanation": "The correct answer is “energy dispersal”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The smallest unit of an element is an?",
+    "choices": [
+      "atom",
+      "cell",
+      "compound",
+      "crystal"
+    ],
+    "answer": "atom",
+    "explanation": "The correct answer is “atom”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Water has the formula?",
+    "choices": [
+      "H₂O",
+      "CO₂",
+      "O₂",
+      "NaCl"
+    ],
+    "answer": "H₂O",
+    "explanation": "The correct answer is “H₂O”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A pH below 7 is?",
+    "choices": [
+      "acidic",
+      "basic",
+      "neutral",
+      "radioactive"
+    ],
+    "answer": "acidic",
+    "explanation": "The correct answer is “acidic”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The center of an atom is the?",
+    "choices": [
+      "nucleus",
+      "electron cloud",
+      "ion",
+      "bond"
+    ],
+    "answer": "nucleus",
+    "explanation": "The correct answer is “nucleus”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A negatively charged particle is an?",
+    "choices": [
+      "electron",
+      "proton",
+      "neutron",
+      "nucleus"
+    ],
+    "answer": "electron",
+    "explanation": "The correct answer is “electron”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The periodic table symbol for gold is?",
+    "choices": [
+      "Au",
+      "Ag",
+      "Gd",
+      "Go"
+    ],
+    "answer": "Au",
+    "explanation": "The correct answer is “Au”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A substance speeding a reaction without being consumed is a?",
+    "choices": [
+      "catalyst",
+      "reactant",
+      "solvent",
+      "salt"
+    ],
+    "answer": "catalyst",
+    "explanation": "The correct answer is “catalyst”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Ionic bonding involves?",
+    "choices": [
+      "electron transfer",
+      "shared protons",
+      "neutron loss",
+      "only weak forces"
+    ],
+    "answer": "electron transfer",
+    "explanation": "The correct answer is “electron transfer”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Avogadro's constant is approximately?",
+    "choices": [
+      "6.02 × 10²³",
+      "3.00 × 10⁸",
+      "9.81",
+      "1.60 × 10⁻¹⁹"
+    ],
+    "answer": "6.02 × 10²³",
+    "explanation": "The correct answer is “6.02 × 10²³”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Oxidation is commonly defined as?",
+    "choices": [
+      "loss of electrons",
+      "gain of electrons",
+      "gain of neutrons",
+      "loss of mass"
+    ],
+    "answer": "loss of electrons",
+    "explanation": "The correct answer is “loss of electrons”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A covalent bond involves?",
+    "choices": [
+      "shared electron pairs",
+      "transferred nuclei",
+      "free protons",
+      "only ions"
+    ],
+    "answer": "shared electron pairs",
+    "explanation": "The correct answer is “shared electron pairs”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The gas released by acid plus carbonate is?",
+    "choices": [
+      "carbon dioxide",
+      "oxygen",
+      "hydrogen",
+      "nitrogen"
+    ],
+    "answer": "carbon dioxide",
+    "explanation": "The correct answer is “carbon dioxide”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The molar mass of O₂ is?",
+    "choices": [
+      "32 g/mol",
+      "16 g/mol",
+      "18 g/mol",
+      "64 g/mol"
+    ],
+    "answer": "32 g/mol",
+    "explanation": "The correct answer is “32 g/mol”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The shape of methane is?",
+    "choices": [
+      "tetrahedral",
+      "linear",
+      "bent",
+      "square planar"
+    ],
+    "answer": "tetrahedral",
+    "explanation": "The correct answer is “tetrahedral”.",
+    "difficulty": "Hard"
+  }
+]

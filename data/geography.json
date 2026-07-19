@@ -1,0 +1,722 @@
+[
+  {
+    "question": "Choose the correct answer: The largest ocean is the?",
+    "choices": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "explanation": "The correct answer is “Pacific Ocean”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Sahara is a?",
+    "choices": [
+      "desert",
+      "river",
+      "mountain",
+      "island"
+    ],
+    "answer": "desert",
+    "explanation": "The correct answer is “desert”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The capital of Japan is?",
+    "choices": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+    ],
+    "answer": "Tokyo",
+    "explanation": "The correct answer is “Tokyo”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Nile flows into the?",
+    "choices": [
+      "Mediterranean Sea",
+      "Red Sea",
+      "Black Sea",
+      "Arabian Sea"
+    ],
+    "answer": "Mediterranean Sea",
+    "explanation": "The correct answer is “Mediterranean Sea”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Equator is at?",
+    "choices": [
+      "0° latitude",
+      "0° longitude",
+      "90° north",
+      "180° longitude"
+    ],
+    "answer": "0° latitude",
+    "explanation": "The correct answer is “0° latitude”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Mount Everest lies in the?",
+    "choices": [
+      "Himalayas",
+      "Andes",
+      "Alps",
+      "Rockies"
+    ],
+    "answer": "Himalayas",
+    "explanation": "The correct answer is “Himalayas”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The capital of Australia is?",
+    "choices": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "answer": "Canberra",
+    "explanation": "The correct answer is “Canberra”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A line joining equal elevations is a?",
+    "choices": [
+      "contour",
+      "meridian",
+      "isobar",
+      "transect"
+    ],
+    "answer": "contour",
+    "explanation": "The correct answer is “contour”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Seasonal reversing winds are called?",
+    "choices": [
+      "monsoons",
+      "trade winds",
+      "westerlies",
+      "jet streams"
+    ],
+    "answer": "monsoons",
+    "explanation": "The correct answer is “monsoons”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Earth's largest hot desert is the?",
+    "choices": [
+      "Sahara",
+      "Gobi",
+      "Kalahari",
+      "Atacama"
+    ],
+    "answer": "Sahara",
+    "explanation": "The correct answer is “Sahara”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Prime Meridian passes through?",
+    "choices": [
+      "Greenwich",
+      "Paris",
+      "Rome",
+      "Cairo"
+    ],
+    "answer": "Greenwich",
+    "explanation": "The correct answer is “Greenwich”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A river's depositional mouth feature can be a?",
+    "choices": [
+      "delta",
+      "cirque",
+      "fjord",
+      "mesa"
+    ],
+    "answer": "delta",
+    "explanation": "The correct answer is “delta”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Ring of Fire surrounds much of the?",
+    "choices": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "explanation": "The correct answer is “Pacific Ocean”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: Population per unit area is?",
+    "choices": [
+      "population density",
+      "birth rate",
+      "migration rate",
+      "life expectancy"
+    ],
+    "answer": "population density",
+    "explanation": "The correct answer is “population density”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The boundary where plates move apart is?",
+    "choices": [
+      "divergent",
+      "convergent",
+      "transform only",
+      "subduction only"
+    ],
+    "answer": "divergent",
+    "explanation": "The correct answer is “divergent”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: El Niño begins with unusual warming in the?",
+    "choices": [
+      "equatorial Pacific",
+      "North Atlantic",
+      "Arctic Ocean",
+      "Mediterranean"
+    ],
+    "answer": "equatorial Pacific",
+    "explanation": "The correct answer is “equatorial Pacific”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A rain shadow forms on the?",
+    "choices": [
+      "leeward side",
+      "windward coast only",
+      "river delta",
+      "ocean trench"
+    ],
+    "answer": "leeward side",
+    "explanation": "The correct answer is “leeward side”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The Coriolis effect results from Earth's?",
+    "choices": [
+      "rotation",
+      "revolution only",
+      "gravity alone",
+      "magnetism"
+    ],
+    "answer": "rotation",
+    "explanation": "The correct answer is “rotation”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: A country's total output measure is?",
+    "choices": [
+      "GDP",
+      "latitude",
+      "albedo",
+      "isobar"
+    ],
+    "answer": "GDP",
+    "explanation": "The correct answer is “GDP”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Choose the correct answer: The demographic transition describes changes in?",
+    "choices": [
+      "birth and death rates",
+      "plate movement",
+      "river erosion",
+      "soil horizons"
+    ],
+    "answer": "birth and death rates",
+    "explanation": "The correct answer is “birth and death rates”.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Apply your knowledge: A line joining equal elevations is a?",
+    "choices": [
+      "contour",
+      "meridian",
+      "isobar",
+      "transect"
+    ],
+    "answer": "contour",
+    "explanation": "The correct answer is “contour”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Seasonal reversing winds are called?",
+    "choices": [
+      "monsoons",
+      "trade winds",
+      "westerlies",
+      "jet streams"
+    ],
+    "answer": "monsoons",
+    "explanation": "The correct answer is “monsoons”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Earth's largest hot desert is the?",
+    "choices": [
+      "Sahara",
+      "Gobi",
+      "Kalahari",
+      "Atacama"
+    ],
+    "answer": "Sahara",
+    "explanation": "The correct answer is “Sahara”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Prime Meridian passes through?",
+    "choices": [
+      "Greenwich",
+      "Paris",
+      "Rome",
+      "Cairo"
+    ],
+    "answer": "Greenwich",
+    "explanation": "The correct answer is “Greenwich”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A river's depositional mouth feature can be a?",
+    "choices": [
+      "delta",
+      "cirque",
+      "fjord",
+      "mesa"
+    ],
+    "answer": "delta",
+    "explanation": "The correct answer is “delta”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Ring of Fire surrounds much of the?",
+    "choices": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "explanation": "The correct answer is “Pacific Ocean”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Population per unit area is?",
+    "choices": [
+      "population density",
+      "birth rate",
+      "migration rate",
+      "life expectancy"
+    ],
+    "answer": "population density",
+    "explanation": "The correct answer is “population density”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The boundary where plates move apart is?",
+    "choices": [
+      "divergent",
+      "convergent",
+      "transform only",
+      "subduction only"
+    ],
+    "answer": "divergent",
+    "explanation": "The correct answer is “divergent”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: El Niño begins with unusual warming in the?",
+    "choices": [
+      "equatorial Pacific",
+      "North Atlantic",
+      "Arctic Ocean",
+      "Mediterranean"
+    ],
+    "answer": "equatorial Pacific",
+    "explanation": "The correct answer is “equatorial Pacific”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A rain shadow forms on the?",
+    "choices": [
+      "leeward side",
+      "windward coast only",
+      "river delta",
+      "ocean trench"
+    ],
+    "answer": "leeward side",
+    "explanation": "The correct answer is “leeward side”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Coriolis effect results from Earth's?",
+    "choices": [
+      "rotation",
+      "revolution only",
+      "gravity alone",
+      "magnetism"
+    ],
+    "answer": "rotation",
+    "explanation": "The correct answer is “rotation”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: A country's total output measure is?",
+    "choices": [
+      "GDP",
+      "latitude",
+      "albedo",
+      "isobar"
+    ],
+    "answer": "GDP",
+    "explanation": "The correct answer is “GDP”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The demographic transition describes changes in?",
+    "choices": [
+      "birth and death rates",
+      "plate movement",
+      "river erosion",
+      "soil horizons"
+    ],
+    "answer": "birth and death rates",
+    "explanation": "The correct answer is “birth and death rates”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The largest ocean is the?",
+    "choices": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "explanation": "The correct answer is “Pacific Ocean”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Sahara is a?",
+    "choices": [
+      "desert",
+      "river",
+      "mountain",
+      "island"
+    ],
+    "answer": "desert",
+    "explanation": "The correct answer is “desert”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The capital of Japan is?",
+    "choices": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+    ],
+    "answer": "Tokyo",
+    "explanation": "The correct answer is “Tokyo”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Nile flows into the?",
+    "choices": [
+      "Mediterranean Sea",
+      "Red Sea",
+      "Black Sea",
+      "Arabian Sea"
+    ],
+    "answer": "Mediterranean Sea",
+    "explanation": "The correct answer is “Mediterranean Sea”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The Equator is at?",
+    "choices": [
+      "0° latitude",
+      "0° longitude",
+      "90° north",
+      "180° longitude"
+    ],
+    "answer": "0° latitude",
+    "explanation": "The correct answer is “0° latitude”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: Mount Everest lies in the?",
+    "choices": [
+      "Himalayas",
+      "Andes",
+      "Alps",
+      "Rockies"
+    ],
+    "answer": "Himalayas",
+    "explanation": "The correct answer is “Himalayas”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Apply your knowledge: The capital of Australia is?",
+    "choices": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "answer": "Canberra",
+    "explanation": "The correct answer is “Canberra”.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Advanced check: The boundary where plates move apart is?",
+    "choices": [
+      "divergent",
+      "convergent",
+      "transform only",
+      "subduction only"
+    ],
+    "answer": "divergent",
+    "explanation": "The correct answer is “divergent”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: El Niño begins with unusual warming in the?",
+    "choices": [
+      "equatorial Pacific",
+      "North Atlantic",
+      "Arctic Ocean",
+      "Mediterranean"
+    ],
+    "answer": "equatorial Pacific",
+    "explanation": "The correct answer is “equatorial Pacific”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A rain shadow forms on the?",
+    "choices": [
+      "leeward side",
+      "windward coast only",
+      "river delta",
+      "ocean trench"
+    ],
+    "answer": "leeward side",
+    "explanation": "The correct answer is “leeward side”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Coriolis effect results from Earth's?",
+    "choices": [
+      "rotation",
+      "revolution only",
+      "gravity alone",
+      "magnetism"
+    ],
+    "answer": "rotation",
+    "explanation": "The correct answer is “rotation”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A country's total output measure is?",
+    "choices": [
+      "GDP",
+      "latitude",
+      "albedo",
+      "isobar"
+    ],
+    "answer": "GDP",
+    "explanation": "The correct answer is “GDP”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The demographic transition describes changes in?",
+    "choices": [
+      "birth and death rates",
+      "plate movement",
+      "river erosion",
+      "soil horizons"
+    ],
+    "answer": "birth and death rates",
+    "explanation": "The correct answer is “birth and death rates”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The largest ocean is the?",
+    "choices": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "explanation": "The correct answer is “Pacific Ocean”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Sahara is a?",
+    "choices": [
+      "desert",
+      "river",
+      "mountain",
+      "island"
+    ],
+    "answer": "desert",
+    "explanation": "The correct answer is “desert”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The capital of Japan is?",
+    "choices": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+    ],
+    "answer": "Tokyo",
+    "explanation": "The correct answer is “Tokyo”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Nile flows into the?",
+    "choices": [
+      "Mediterranean Sea",
+      "Red Sea",
+      "Black Sea",
+      "Arabian Sea"
+    ],
+    "answer": "Mediterranean Sea",
+    "explanation": "The correct answer is “Mediterranean Sea”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Equator is at?",
+    "choices": [
+      "0° latitude",
+      "0° longitude",
+      "90° north",
+      "180° longitude"
+    ],
+    "answer": "0° latitude",
+    "explanation": "The correct answer is “0° latitude”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Mount Everest lies in the?",
+    "choices": [
+      "Himalayas",
+      "Andes",
+      "Alps",
+      "Rockies"
+    ],
+    "answer": "Himalayas",
+    "explanation": "The correct answer is “Himalayas”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The capital of Australia is?",
+    "choices": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "answer": "Canberra",
+    "explanation": "The correct answer is “Canberra”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A line joining equal elevations is a?",
+    "choices": [
+      "contour",
+      "meridian",
+      "isobar",
+      "transect"
+    ],
+    "answer": "contour",
+    "explanation": "The correct answer is “contour”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Seasonal reversing winds are called?",
+    "choices": [
+      "monsoons",
+      "trade winds",
+      "westerlies",
+      "jet streams"
+    ],
+    "answer": "monsoons",
+    "explanation": "The correct answer is “monsoons”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Earth's largest hot desert is the?",
+    "choices": [
+      "Sahara",
+      "Gobi",
+      "Kalahari",
+      "Atacama"
+    ],
+    "answer": "Sahara",
+    "explanation": "The correct answer is “Sahara”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Prime Meridian passes through?",
+    "choices": [
+      "Greenwich",
+      "Paris",
+      "Rome",
+      "Cairo"
+    ],
+    "answer": "Greenwich",
+    "explanation": "The correct answer is “Greenwich”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: A river's depositional mouth feature can be a?",
+    "choices": [
+      "delta",
+      "cirque",
+      "fjord",
+      "mesa"
+    ],
+    "answer": "delta",
+    "explanation": "The correct answer is “delta”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: The Ring of Fire surrounds much of the?",
+    "choices": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "explanation": "The correct answer is “Pacific Ocean”.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Advanced check: Population per unit area is?",
+    "choices": [
+      "population density",
+      "birth rate",
+      "migration rate",
+      "life expectancy"
+    ],
+    "answer": "population density",
+    "explanation": "The correct answer is “population density”.",
+    "difficulty": "Hard"
+  }
+]
